@@ -1,5 +1,5 @@
 {
-  "name": "com.meill2486.ide.zed",
+  "name": "com.skir-hz.ide.zed",
   "displayName": "Zed Editor",
   "description": "Zed Editor Integration For Unity",
   "version": "0.2.0",
@@ -9,16 +9,16 @@
   },
   "license": "MIT",
   "author": {
-    "name": "Meill2486",
-    "url": "https://github.com/Meill2486"
+    "name": "skir-hz",
+    "url": "https://github.com/skir-hz"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Meill2486/unity-ide-zed.git"
+    "url": "https://github.com/skir-hz/unity-ide-zed.git"
   },
-  "documentationUrl": "https://github.com/Meill2486/unity-ide-zed#readme",
-  "changelogUrl": "https://github.com/Meill2486/unity-ide-zed/blob/main/CHANGELOG.md",
-  "licensesUrl": "https://github.com/Meill2486/unity-ide-zed/blob/main/LICENSE",
+  "documentationUrl": "https://github.com/skir-hz/unity-ide-zed#readme",
+  "changelogUrl": "https://github.com/skir-hz/unity-ide-zed/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/skir-hz/unity-ide-zed/blob/main/LICENSE",
   "keywords": [
     "unity",
     "zed",

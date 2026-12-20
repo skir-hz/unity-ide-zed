@@ -10,7 +10,7 @@ Register [Zed](https://zed.dev) as Unity's external script editor to open script
 - Zed 0.232.2 or later. This is the first stable release that supports `--existing` (`-e`), which is required to open scripts.
 - Visual Studio Editor (`com.unity.ide.visualstudio`) 2.0.20 or later. Unity Package Manager installs it as a dependency.
 
-In Package Manager, select **Add package from git URL** and enter `https://github.com/Meill2486/unity-ide-zed.git`. To pin version 0.2.0, use `https://github.com/Meill2486/unity-ide-zed.git#v0.2.0`. You can also copy the entire package, including its `.meta` files, to `Packages/com.meill2486.ide.zed/` in your Unity project.
+In Package Manager, select **Add package from git URL** and enter `https://github.com/skir-hz/unity-ide-zed.git`. To pin version 0.2.0, use `https://github.com/skir-hz/unity-ide-zed.git#v0.2.0`. You can also copy the entire package, including its `.meta` files, to `Packages/com.skir-hz.ide.zed/` in your Unity project.
 
 ## Select Zed
 
@@ -46,7 +46,7 @@ With Zed selected, the integration checks the project's `.zed/settings.json` whe
 
 1. Select Zed in **Preferences > External Tools**, then double-click a C# script in the Project window. Confirm that Zed opens the corresponding project and file.
 2. Double-click a Console entry with a file location. Confirm that Zed jumps to the corresponding script and line.
-3. To run the package tests, add `"testables": ["com.meill2486.ide.zed"]` at the top level of your project's `Packages/manifest.json`, or append the package name to the existing list. Run the tests under `Tests/Editor` from **Window > General > Test Runner > EditMode**.
+3. To run the package tests, add `"testables": ["com.skir-hz.ide.zed"]` at the top level of your project's `Packages/manifest.json`, or append the package name to the existing list. Run the tests under `Tests/Editor` from **Window > General > Test Runner > EditMode**.
 
 ## License
 
